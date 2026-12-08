@@ -250,6 +250,7 @@
 - [Adobe](https://www.adobe.com)
 - [ADP](https://www.adp.com)
 - [AlfaGift](https://www.alfagift.id)
+- [Anthropic](https://www.anthropic.com)
 - [BlaBlaCar](https://www.blablacar.com)
 - [Care.com](https://www.care.com)
 - [Carnegie Robotics LLC](https://carnegierobotics.com)
