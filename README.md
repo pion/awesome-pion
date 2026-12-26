@@ -121,6 +121,7 @@
 - [pion/webrtc-voicemail](https://github.com/pion/webrtc-voicemail) - Create voicemails via WebRTC and Transcribe them.
 - [porjo/babelcast](https://github.com/porjo/babelcast) - A WebRTC audio broadcast server
 - [roboportal](https://github.com/roboportal) - Customizable robot control with onboard video streaming
+- [rstreamlabs/rstream-examples](https://github.com/rstreamlabs/rstream-examples/tree/main/webrtc-video/producer) - Go example that streams H.264 from GStreamer to a browser using Pion and WHEP
 - [screego](https://github.com/screego/server) - Screen sharing for developers
 - [sipeed/NanoKVM](https://github.com/sipeed/NanoKVM) - IP-KVM with a Pion-powered WebRTC video streamer
 - [sipeed/picoclaw](https://github.com/sipeed/picoclaw) - AI assistant using Pion RTP and WebRTC media tooling for audio processing
