@@ -43,6 +43,7 @@
 ## Tools
 
 - [1mb-dev/natcheck](https://github.com/1mb-dev/natcheck) - NAT type diagnosis CLI built on pion/stun. Reports a WebRTC direct-P2P forecast.
+- [Web Audio WebRTC diagnostic lab](https://arcmira.com/speech-glossary/signals/webrtc-audio) - Interactive browser lab for WebRTC audio, Opus, NetEQ, and FEC diagnostics.
 
 <details>
 <summary> Old Tools </summary>
