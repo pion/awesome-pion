@@ -172,6 +172,7 @@
 - [krisapa/peerbeam](https://github.com/krisapa/peerbeam) - Fast and secure p2p file transfer powered by WebRTC 🚀
 - [kulikov0/whitelist-bypass](https://github.com/kulikov0/whitelist-bypass) - Tunnels traffic through Pion WebRTC media and DataChannels
 - [libp2p/go-libp2p](https://github.com/libp2p/go-libp2p) - Go implementation of libp2p with WebRTC transports powered by Pion
+- [maxwelllin-kingkey/foldersync](https://github.com/maxwelllin-kingkey/foldersync) - Peer-to-peer folder sync and phone photo backup over Pion WebRTC DataChannels
 - [peer-calls/peer-calls](https://github.com/peer-calls/peer-calls) - Video conferencing solution. Version 4 ships with a complete server rewrite in Go. Chat messages and file sharing is powered by `pion/webrtc`'s DataChannel API when the SFU is enabled
 - [PiterWeb/LibreRemotePlay](https://github.com/PiterWeb/LibreRemotePlay) - Steam RemotePlay Alternative powered by P2P and the Web
 - [pojntfx/weron](https://github.com/pojntfx/weron) - Overlay networks and VPNs powered by Pion WebRTC
